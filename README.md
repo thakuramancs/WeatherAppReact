@@ -12,7 +12,7 @@ A simple and stylish weather application built with React. It fetches and displa
 
 ## Screenshot
 
-![Weather App Screenshot](WeatherApp/weatherApp/public/Screenshot 2025-09-01 at 7.43.59 PM.png) 
+![WeatherApp/weatherApp/public/Screenshot 2025-09-01 at 7.43.59 PM.png](WeatherApp/weatherApp/public/Screenshot 2025-09-01 at 7.43.59 PM.png) 
 
 ## Tech Stack
 
